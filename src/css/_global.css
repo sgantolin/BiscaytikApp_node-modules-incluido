@@ -127,6 +127,13 @@ body main .BKTT-Badge.bg-primary,
  align-items: center;
  width: fit-content !important;
 }
+.BKTT-bg-grey{
+    background: var(--grey__background)!important;
+}
+.BKTT-bg-grey p, .BKTT-bg-grey .BKTT-Block__title *{
+    color: var(--text-color__grey)!important;
+}
+
 
 .BKTT-Badge .BKTT-Icon {
  max-height: 18px;
