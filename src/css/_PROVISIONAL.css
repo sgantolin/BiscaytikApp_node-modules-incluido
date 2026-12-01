@@ -1,0 +1,8 @@
+html #ms-designer-ribbon{
+    display: none;
+}
+@media (max-width: 991px) {
+    .BKTT-Search--mobile .BKTT-Button .BKTT-Icon:berfore{
+        color: red;
+    }
+}

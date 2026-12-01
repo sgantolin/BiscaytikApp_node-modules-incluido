@@ -242,18 +242,12 @@
         right: -11px;
         width: fit-content;
         background: var(--custom-white);
-        /*margin-right: 5px;*/
         min-width: 400px;
     }
 
     .BKTT-Header .navbar-collapse .nav-item {
         min-width: 100%;
     }
-
-    /*.BKTT-Logo+div {
-        width: 46%;
-        justify-content: flex-start;
-    }*/
 
     .BKTT-Logo {
         max-width: 200px !important;
@@ -263,6 +257,7 @@
     .BKTT-Logo+div .BKTT-Search {
         padding-left: 0;
         position: relative;
+        margin-right: 8px;
     }
 
     .BKTT-Search .visually-hidden,

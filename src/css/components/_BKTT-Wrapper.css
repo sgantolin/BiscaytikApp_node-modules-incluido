@@ -5,6 +5,7 @@
  width: 100%;
  display: flex;
  justify-content: center;
+ margin-top: 0!important;
 }
 
 .BKTT-Block__overlay {

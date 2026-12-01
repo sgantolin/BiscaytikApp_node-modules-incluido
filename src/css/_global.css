@@ -101,6 +101,7 @@ body main .BKTT-Badge.bg-primary,
 .BKTT-ThemeTurismo {
  margin-top: 56px;
  background-color: var(--custom-white);
+ padding-bottom: 0!important;
 }
 
 #root,
@@ -119,7 +120,7 @@ body main .BKTT-Badge.bg-primary,
 }
 
 .BKTT-Badge,
-.forminputservicios li {
+.forminputservicios li, .BKTT-Badge.bg-light {
  padding: 4px 8px;
  /*background-color: var(--grey__background) !important;*/
  gap: 8px;
@@ -129,9 +130,10 @@ body main .BKTT-Badge.bg-primary,
 }
 .BKTT-bg-grey{
     background: var(--grey__background)!important;
+    padding: 3rem 0;
 }
 .BKTT-bg-grey p, .BKTT-bg-grey .BKTT-Block__title *{
-    color: var(--text-color__grey)!important;
+    color: var(--text-color)!important;
 }
 
 
@@ -182,14 +184,12 @@ h3,
 .h3 {
  font-size: 18px;
  line-height: inherit;
- /*font-weight: 600;*/
 }
 
 .BKTT-ThemeTurismo main p,
 .BKTT-ThemeTurismo main li,
 .BKTT-ThemeTurismo main span {
- font-size: 14px;
- /*margin-right: 0;*/
+ font-size: 13px;
 }
 
 .BKTT-Data {
@@ -835,9 +835,9 @@ h3,
  }
 
  /*map*/
- .BKTT-Map {
+ /*.BKTT-Map {
   display: none;
- }
+ }*/
 
  .BKTT-Detalle__title,
  .BKTT-Detalle__title {
@@ -849,9 +849,9 @@ h3,
   margin-top: 1rem;
  }
 
- .BKTT-Tags li .BKTT-Icon {
+ /*.BKTT-Tags li .BKTT-Icon {
   display: none;
- }
+ }*/
 
  .BKTT-Main section {
   padding: 0;

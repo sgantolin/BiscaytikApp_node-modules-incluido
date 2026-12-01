@@ -208,9 +208,12 @@
  .BKTT-Search--mobile:has(.BKTT-Button:hover) .container.show {
   display: block;
   position: absolute;
-  width: 100%;
-  top: 54px;
-  left: 0;
+  /*width: 100%;*/
+  width: 372px;
+  /*top: 54px;*/
+  top: 47px;
+  /*left: 0;*/
+  right: -50px;
   box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
   z-index: 888;
  }
@@ -231,7 +234,15 @@
  .BKTT-Nav .container-fluid .navbar-toggle {
   min-width: fit-content;
   border: none;
+  display: flex;
+  height: 38px;
+  width: 40px;
+  justify-content: center;
+  align-items: center;
  }
+  .BKTT-Nav .container-fluid .navbar-toggle .BKTT-Icon{
+    margin:0;
+  }
 
  .BKTT-Search--mobile .BKTT-Button:hover,
  .BKTT-Search--mobile .BKTT-Button:focus {
@@ -376,6 +387,7 @@
  .BKTT-Header #BKTT-Search--mobileCollap #BKTT-Search--shared #SearchBox .ms-srch-sb-border {
   border: none;
   position: relative;
+  width: 100%;
  }
 
  .BKTT-Header #BKTT-Search--mobileCollap #BKTT-Search--shared #SearchBox .ms-srch-sb-border input {

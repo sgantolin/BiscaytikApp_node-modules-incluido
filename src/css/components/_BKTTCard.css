@@ -127,8 +127,9 @@
  text-overflow: ellipsis;
 }
 .BKTT-ThemeTurismo main .BKTT-Card__Data{
- flex-direction:row!important;
+ flex-direction:column!important;
  width:100%;
+ align-items: start!important;
 }
 .BKTT-ThemeTurismo main .BKTT-Card__Data * {
  gap: 8px;
@@ -277,6 +278,7 @@
 .BKTT-ThemeTurismo main .BKTT-Card__Data strong[itemprop="price"] {
  font-size: 1rem;
  text-transform: uppercase;
+ white-space: nowrap;
 }
 .BKTT-ThemeTurismo main .BKTT-Card__Data span[itemprop="address"] , .BKTT-ThemeTurismo main .BKTT-Card__Data span[itemprop="openingHours"],.BKTT-ThemeTurismo main .BKTT-Card__Data strong[itemprop="price"]{
  width: fit-content;
@@ -292,6 +294,10 @@
 .BKTT-ThemeTurismo main .BKTT-Card__Data span br {
  display: none;
 }
+.BKTT-ThemeTurismo main .BKTT-Card__Data .BKTT-Icon.fa-clock{
+    margin-left:0!important;
+}
+.BKTT-ThemeTurismo main .BKTT-Card__Data .BKTT-Icon.fa-clock ~ .BKTT-Label{}
 
 /* === RESPONSIVE === */
 @media (max-width: 991px) {

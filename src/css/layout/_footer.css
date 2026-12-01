@@ -72,7 +72,7 @@
 
 .BKTT-footer ul li a {
  color: var(--footer-text-color);
- text-decoration: underline;
+ text-decoration: none;
  font-size: 13px;
  line-height: 17px;
  font-weight: 600;

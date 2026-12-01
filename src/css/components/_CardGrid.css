@@ -264,6 +264,7 @@ h3.BKTT-CardGrid__title {
 .BKTT-Main .ms-webpart-zone>div {
   display: block;
   width: 100%!important;
+  margin-bottom: 0;
 }
 
 .BKTT-CardContainer__card--horizontal .BKTT-Card__Body p {
