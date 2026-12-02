@@ -1,8 +1,64 @@
-html #ms-designer-ribbon{
-    display: none;
+html[data-url*="turismopre.gernika.eus"] #ms-designer-ribbon,
+/*html[data-url*="turismopre.gernika.eus"] .ms-webpart-chrome-fullWidth,*/
+.BKTT-Filtros .btn-cruz{
+    display: none!important;
+}
+.BKTT-Filtros .BKTT-Filters__chips img{
+    margin-right:0!important;
+}
+.BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn.is-selected:after{
+    margin-left:0;
 }
 @media (max-width: 991px) {
-    .BKTT-Search--mobile .BKTT-Button .BKTT-Icon:berfore{
-        color: red;
+    #maincontent.BKTT-Detalle, #maincontent.page_title2{
+        padding-top:56px;
+    }
+    .BKTT-WebPartZone-H75--L + .BKTT-WebPartZone-H25--R{
+        margin-top: 0;
+    }
+    .BKTT-Detalle__header{
+        margin-bottom: 1rem;
+    }
+    h1.BKTT-Detalle__title{
+        margin-bottom: 0;
+    }
+    .BKTT-Detalle .col-3,.BKTT-Detalle .col-9/*,.BKTT_timeline-basic-example*/{
+        width: 100%;
+    }
+    .BKTT-Detalle__section .card{
+        overflow-x: scroll;
+    }
+    .BKTT-Detalle .BKTT-Masonry .masonry-item .card, .BKTT-Detalle__section .card.bg-light{
+        overflow: hidden;
+    }
+    .BKTT-Detalle__section .card.bg-light .align-items-center{
+        flex-direction: column;
+    }
+    .BKTT-Detalle__section .card.bg-light .align-items-center .bg-white{
+        width:100%;
+    }
+    .BKTT-Detalle__section .border.mx-auto .ms-3{
+        margin-left:0!important;
+        margin-top: 1rem;
+    }
+    .BKTT-Detalle__section .bg-body-tertiary.border-start{
+        border-left:none!important;
+    }
+    .BKTT-Detalle__section table th, .BKTT-Detalle__section table td{
+        padding: 0 8px;
+    }
+    .BKTT-Detalle__section .BKTT-Collapse + .collapse .row .col, .page_title2 .BKTT-Collapse + .collapse .row .col{
+        flex:auto;
+        width: 100%;
+        padding: 0;
+    }
+    .BKTT-Detalle article .align-items-center span{
+        display: flex;
+        justify-content: center;
+    }
+    .BKTT-Detalle article .align-items-center span + div{
+        margin-left: 0!important;
+        text-align: center;
+        margin-top: 1rem;
     }
 }
