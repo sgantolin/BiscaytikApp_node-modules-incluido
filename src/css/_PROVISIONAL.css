@@ -9,7 +9,90 @@ html[data-url*="turismopre.gernika.eus"] #ms-designer-ribbon,
 .BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn.is-selected:after{
     margin-left:0;
 }
+.BKTT-FigureSlider{
+    margin-bottom: 20px;
+}
+.BKTT-Main .container + .container .ms-webpart-zone, .BKTT-Main .container + .row .ms-webpart-zone{
+    margin:2rem auto 0;
+}
+.BKTT-Tags li span.BKTT-Icon:before{
+    font-family: "Font Awesome 6 Pro";
+}
+.BKTT-Main .ms-webpart-chrome-vertical{
+    display:block;
+}
+.BKTT-Main .ms-webpart-cell-vertical ul .BKTT-CardContainer__item{
+    width: 100%;
+}
+.BKTT-Main .ms-webpart-cell-vertical ul .BKTT-CardContainer__item .BKTT-CardContainer__card{
+    height: 150px;
+}
+.BKTT-Main .ms-webpart-zone > div[style="padding:0;"]{
+        display: none;
+    }
+h2.ms-webpart-titleText, .BKTT-Main .ms-rtestate-field h2{
+    line-height: 3rem;
+    margin-bottom: 0;
+}
+.BKTT-CardContainer__card .BKTT-Tags .BKTT-Icon{
+    max-height:16px;
+}
+.BKTT-bg-grey.BKTT-Block *{
+    color: inherit;
+}
+.BKTT-Main .text-primary {
+    color: var(--primary-color)!important;
+}
+.BKTT-footer ul + h3{
+    margin-top: 1.5rem;
+}
+.BKTT-footer .BKTT-RRSS + ul li{
+    font-size: 0.85rem;
+}
+.BKTT-footer .BKTT-RRSS ul:first-child a{
+    font-size: 1.5rem;
+}
+/*Listado*/
+.BKTT-Listado .ms-webpart-chrome-title{
+    display: none;
+}
+.BKTT-Listado .BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn img {
+    margin-right:0!important;
+}
+.BKTT-Listado .WPZT-ListCont--Default, .BKTT-Detalle{
+    margin-bottom:2rem;
+}
+h3.BKTT-Card__title, .BKTT-Card__title a,  .BKTT-Card__title a.carousel-item:after {
+    color: var(--primary-color);
+}
+li:hover h3.BKTT-Card__title , li:focus h3.BKTT-Card__title, li:hover h3.BKTT-Card__title a, li:focus h3.BKTT-Card__title a, li:hover h3.BKTT-Card__title a:after, li:focus h3.BKTT-Card__title a:after{
+    color: var(--primary-color);
+}
+li:hover .sliderSummaryLinkItem h3.BKTT-Card__title , li:focus .sliderSummaryLinkItem h3.BKTT-Card__title, li:hover .sliderSummaryLinkItem h3.BKTT-Card__title a, li:focus .sliderSummaryLinkItem h3.BKTT-Card__title a, li:hover .sliderSummaryLinkItem h3.BKTT-Card__title a:after, li:focus .sliderSummaryLinkItemh3.BKTT-Card__title a:after{
+    color: var(--custom-white);
+}
 @media (max-width: 991px) {
+    .BKTT-Main{
+        margin-top: 56px;
+    }
+    .BKTT-Main .page_title2, .BKTT-Main .BKTT-Detalle{
+        padding-top:0!important;
+    }
+    .BKTT-Nav .navbar-nav .dropdown-menu>li>a:hover, .BKTT-Nav .navbar-nav .dropdown-menu>li>a:focus{
+        background-color: transparent;
+        color: var(--primary-color);
+        outline: none;
+        box-shadow: none;
+    }
+    /*slider*/
+    .BKTT-FigureSlider, .BKTT-FigureSlider .carousel-item:after, .BKTT-FigureSlider .w-100{
+        height: 650px;
+    }
+    .BKTT-FigureSlider .carousel, .BKTT-FigureSlider .carousel-inner{
+        height: 100%;
+    }
+    /*end slider*/
+    
     #maincontent.BKTT-Detalle, #maincontent.page_title2{
         padding-top:56px;
     }
@@ -60,5 +143,21 @@ html[data-url*="turismopre.gernika.eus"] #ms-designer-ribbon,
         margin-left: 0!important;
         text-align: center;
         margin-top: 1rem;
+    }
+    /*wrapper*/
+    .BKTT-Block__grid{
+        padding-left:2rem;
+        padding-right:2rem;
+    }
+    .BKTT-Block__grid .BKTT-Block__content{
+        padding-right: 0;
+    }
+    .BKTT-Block__grid .BKTT-Block__section--cards{
+        padding-bottom: 0;
+        min-height: fit-content;
+    }
+    .BKTT-Main .BKTT-Block.BKTT-bg-grey{
+        padding-top: 2rem;
+        padding-bottom: 2rem;
     }
 }
