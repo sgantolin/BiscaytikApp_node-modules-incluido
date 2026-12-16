@@ -1,0 +1,23 @@
+/* MASONRY */
+
+.BKTT-Detalle .BKTT-Masonry {
+  column-count: 3;
+  column-gap: 1rem;
+}
+.BKTT-Detalle .BKTT-Masonry .masonry-item {
+  width: 100%;
+  display: block;
+  margin-bottom: 1rem;
+  break-inside: avoid;
+}
+.BKTT-Detalle .BKTT-Masonry .masonry-item .card {
+  line-height: 0;
+}
+.BKTT-Detalle .BKTT-Masonry .masonry-item .card img {
+  display: block;
+}
+@media (max-width: 767px) {
+  .BKTT-Detalle .BKTT-Masonry {
+    column-count: 2;
+  }
+}

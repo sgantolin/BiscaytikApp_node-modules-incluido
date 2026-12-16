@@ -9,7 +9,6 @@
   width: 100%;
 }
 
-/*.p-component-overlay,*/
 .BKTT-Modal.fade.show {
   position: absolute;
   top: 0;
@@ -18,8 +17,6 @@
   width: 100%;
   height: 100%;
 }
-
-/*.p-component-overlay::before,*/
 .BKTT-Modal.fade.show::before {
   content: "";
   position: absolute;

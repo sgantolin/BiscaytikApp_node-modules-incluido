@@ -6,7 +6,6 @@
  border-bottom-width: 1px;
  border-bottom-style: solid;
  border-bottom-color: var(--border-color);
- box-shadow: none;
  border-radius: 0px;
  height: 56px;
  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.25);
@@ -45,14 +44,6 @@
  font-style: italic;
  font-family: var(--font-family);
 }
-
-/*.BKTT-Search .input-group input[value="Búsqueda..."] {
- font-family: var(--font-family-italic);
-}
-
-.BKTT-Search .input-group input::placeholder {
- font-style: italic;
-}*/
 
 .BKTT-Search .input-group input:focus {
  border-radius: 20px !important;
@@ -208,19 +199,14 @@
  .BKTT-Search--mobile:has(.BKTT-Button:hover) .container.show {
   display: block;
   position: absolute;
-  /*width: 100%;*/
   width: 372px;
-  /*top: 54px;*/
   top: 47px;
-  /*left: 0;*/
   right: -50px;
   box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
   z-index: 888;
  }
 
  .BKTT-Search--mobile .BKTT-Button {
-  border-color: transparent;
-  background-color: transparent;
   padding: 4px 7px;
   min-width: fit-content;
   background-color: transparent !important;
@@ -250,11 +236,6 @@
   box-shadow: none;
  }
 
- .BKTT-Search--mobile[aria-expanded="true"]>.BKTT-Button>.BKTT-Icon:before {
-  content: "\f05e";
-  color: var(--primary-color);
- }
-
  .BKTT-Search--mobile .BKTT-Button .BKTT-Icon:before {
   color: var(--link-color);
   font-size: 1.3rem;
@@ -269,9 +250,10 @@
  .BKTT-Search--mobile .container .input-group {
   background-color: var(--custom-white);
   border-radius: 8px;
+  width: 100%;
  }
-
  .BKTT-Search--mobile .container .input-group .form-control {
+  padding-left: 20px;
   height: 44px;
   border-color: transparent;
  }
@@ -279,10 +261,6 @@
  .BKTT-Search,
  .BKTT-Search--mobile>.BKTT-Button {
   display: block;
- }
-
- .BKTT-Search--mobile .container .input-group {
-  width: 100%;
  }
 
  .BKTT-Search input,
@@ -325,10 +303,6 @@
   display: block;
   clear: both;
   margin-top: 55px;
- }
-
- .BKTT-Search--mobile .container .input-group .form-control {
-  padding-left: 20px;
  }
 
  .BKTT-Search--mobile .container .input-group .BKTT-Button {

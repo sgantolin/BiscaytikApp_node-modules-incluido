@@ -6,6 +6,7 @@
   justify-content: flex-start !important;
   flex-wrap: wrap;
   gap: 8px;
+  margin-bottom: 0.5rem;
 }
 
 .BKTT-CardGrid {
@@ -79,7 +80,7 @@ h3.BKTT-CardGrid__title {
 /*25 w*/
 .BKTT-Main div[class*="BKTT-WebPartZone-H25--"] {
   overflow: hidden;
-  overflow-x: auto;
+  overflow-x: hidden;
 }
 
 .BKTT-Main div[class*="BKTT-WebPartZone-H25--"] ul {
@@ -110,9 +111,7 @@ h3.BKTT-CardGrid__title {
 }
 
 /*end rutas*/
-.BKTT-Main ul:has(> .BKTT-CardContainer__item) {
-  margin-bottom: 0.5rem;
-}
+
 
 /*horizontal*/
 [class*="BKTT-WebPartZone-H25--"] .BKTT-CardContainer__card--horizontal,
@@ -124,7 +123,7 @@ h3.BKTT-CardGrid__title {
 
 .BKTT-CardContainer:has(.BKTT-CardContainer__card--horizontal) li:nth-child(odd),
 .dfwp-column:has(.BKTT-CardContainer__card--horizontal) li:nth-child(odd) {
-  background-color: --var(--grey__background);
+  background-color: var(--grey__background);
 }
 
 .BKTT-CardContainer__card.BKTT-CardContainer__card--no-image .BKTT-Card__main {
@@ -143,7 +142,7 @@ h3.BKTT-CardGrid__title {
 [class*="BKTT-WebPartZone-H50--"] .BKTT-Card__Data,
 [class*="BKTT-WebPartZone-H75--"] .BKTT-Card__Data {
   flex-wrap: wrap;
-  gap:8px;
+  gap: 8px;
 }
 
 /*25*/
@@ -174,11 +173,6 @@ h3.BKTT-CardGrid__title {
 
 /*listado*/
 
-.BKTT-carousel .BKTT-CarrouselControl {
-  bottom: 0 !important;
-}
-
-/* Figure sin imagen con clase condicional */
 .BKTT-CardContainer__card--no-image.card {
   border: 1px solid var(--border-color) !important;
 }
@@ -194,12 +188,14 @@ h3.BKTT-CardGrid__title {
 
 .BKTT-CardContainer__card--no-image .BKTT-Card__figure .BKTT-Badge {
   background-color: transparent;
-  padding: 0;
   color: var(--text-color__grey) !important;
   font-weight: 500;
   font-size: 0.9rem;
   padding: 0.5rem;
   border-radius: 8px;
+  position: static;
+  display: inline-block;
+  margin: 0.75rem 1rem;
 }
 
 .BKTT-CardContainer__card.BKTT-CardContainer__card--horizontal.BKTT-CardContainer__card--no-image {
@@ -214,12 +210,6 @@ h3.BKTT-CardGrid__title {
   height: auto;
   min-height: 0;
   overflow: visible;
-}
-
-.BKTT-CardContainer__card--no-image .BKTT-Card__figure .BKTT-Badge {
-  position: static;
-  display: inline-block;
-  margin: 0.75rem 1rem;
 }
 
 /* end Figure sin imagen con clase condicional */
@@ -240,7 +230,8 @@ h3.BKTT-CardGrid__title {
   align-content: flex-start;
   justify-content: space-between
 }
-.BKTT-Main .ms-webpart-cell-vertical ul .BKTT-Tags{
+
+.BKTT-Main .ms-webpart-cell-vertical ul .BKTT-Tags {
   flex-direction: row;
   align-items: center;
 }
@@ -263,7 +254,7 @@ h3.BKTT-CardGrid__title {
 
 .BKTT-Main .ms-webpart-zone>div {
   display: block;
-  width: 100%!important;
+  width: 100% !important;
   margin-bottom: 0;
 }
 
@@ -277,10 +268,15 @@ h3.BKTT-CardGrid__title {
   align-items: center;
   margin-bottom: 0 !important;
 }
+
 .BKTT-CardContainer__card .BKTT-Tags {
-  gap:8px !important;
+  gap: 8px !important;
   margin-top: 4px;
-  margin-bottom:0;
+  margin-bottom: 0;
+}
+
+.BKTT-CardContainer__card .BKTT-Tags .BKTT-Icon {
+  max-height: 16px;
 }
 
 .BKTT-CardContainer__card--horizontal .BKTT-progress__Container {
@@ -299,8 +295,9 @@ h3.BKTT-CardGrid__title {
   max-height: 200px;
 }
 
-/*carrusel*/
+/*carrusel
 .BKTT-carousel .BKTT-CarrouselControl {
+  bottom: 0 !important;
   margin-left: 8px;
 }
 
@@ -313,11 +310,10 @@ h3.BKTT-CardGrid__title {
 
 .BKTT-carousel .BKTT-Button.carousel-control-next {
   left: 30px;
-}
+}*/
 
-/*.BKTT-WebPartZone-H25--L*/.BKTT-Main div[class*="BKTT-WebPartZone-H25--"] {
-  overflow-x: hidden;
-}
+/*.BKTT-WebPartZone-H25--L*/
+
 
 .BKTT-Main div[class*="BKTT-WebPartZone-H25--"] .ms-webpart-zone {
   display: block;
@@ -366,8 +362,6 @@ h3.BKTT-CardGrid__title {
     top: 0;
   }
 
-  .BKTT-CardContainer__item .ms-webpart-cell-horizontal img {}
-
   .BKTT-CardContainer__card--horizontal .BKTT-Card__figure img {
     display: none;
   }
@@ -395,12 +389,14 @@ h3.BKTT-CardGrid__title {
     flex-direction: column;
   }
 
-  /*[class*="BKTT-WebPartZone-"] .BKTT-Card__figure,*/
   [class*="BKTT-WebPartZone-"] p[itemprop="description"] {
     display: none;
   }
 
   /*end rutas*/
+  .BKTT-WebPartZone-H75--L+.BKTT-WebPartZone-H25--R {
+    margin-top: 0;
+  }
 }
 
 @media (max-width: 768px) {

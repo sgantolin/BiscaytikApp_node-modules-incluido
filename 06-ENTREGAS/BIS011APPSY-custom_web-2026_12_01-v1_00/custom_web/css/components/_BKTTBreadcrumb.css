@@ -1,0 +1,96 @@
+/*.BKTT-Breadcrumb__list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: 0;
+    padding: 1rem 0;
+    list-style: none;
+}
+
+.BKTT-Breadcrumb__item {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.BKTT-Breadcrumb__separator {
+    color: var(--primary-color);
+    font-size: .75rem;
+    font-family: 'Font Awesome 6 Pro';
+    content: "\f054";
+}
+
+.BKTT-Breadcrumb__link {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color .2s;
+}
+
+.BKTT-Breadcrumb__link:hover {
+    color: var(--secondary-color);
+}
+
+.BKTT-Breadcrumb__text {
+    color: var(--text-color);
+}
+
+.BKTT-Breadcrumb__item.is-active .BKTT-Breadcrumb__text {
+    color: var(--text-color);
+    font-weight: 400;
+}
+
+/*sharepoint*
+.BKTT-Main nav.container ul,
+.BKTT-Main .pagenation ul {
+    padding-left: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: 0;
+    padding: 1rem 0;
+}
+
+.BKTT-Main nav.container li,
+.BKTT-Main .pagenation li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+hasta aquí old*/
+.BKTT-Breadcrumb__list ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: 0;
+    padding: 1rem 0;
+    list-style: none;
+}
+
+.BKTT-Breadcrumb__list ul li:first-child {
+    width: 15px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.BKTT-Breadcrumb__list ul li:first-child a:before {
+    content: "\f015";
+    font-family: 'Font Awesome 6 Pro';
+    margin-right: 8px;
+    color: var(--link-color);
+}
+
+.BKTT-Breadcrumb__list ul li:after {
+    content: "\f061";
+    font-family: 'Font Awesome 6 Pro';
+    color: var(--primary-color);
+    margin-left: 8px;
+}
+
+.BKTT-Breadcrumb__list ul li:last-child:after {
+    content: "";
+}

@@ -1,150 +1,22 @@
-/*.BKTT-Gallery {
-  width: 100%;
-}
-
-.BKTT-Gallery button {
-  appearance: none;
-  border: 0;
-  padding: 0;
-  background: transparent;
-  cursor: pointer;
-}
-
-/* FEATURED *
-
-.BKTT-Gallery--featured .BKTT-Gallery__main {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-  border-radius: 0.25rem;
-}
-
-.BKTT-Gallery__mainImage {
-  width: 100%;
-  height: 360px;
-  object-fit: cover;
-  display: block;
-}
-
-.BKTT-Gallery__dots {
-  position: absolute;
-  top: 0.75rem;
-  right: 0.75rem;
-  display: flex;
-  gap: 0.25rem;
-  z-index: 2;
-}
-
-.BKTT-Gallery__dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.7) !important;
-}
-
-.BKTT-Gallery__dot.is-active {
-  background: var(--custom-white) !important;
-}
-
-.BKTT-Gallery__thumbs {
-  position: absolute;
-  right: 0.75rem;
-  bottom: 0.75rem;
-  display: flex;
-  gap: 0.5rem;
-  z-index: 2;
-}
-
-.BKTT-Gallery__thumb {
-  width: 92px;
-  height: 72px;
-  border-radius: 0.25rem;
-  overflow: hidden;
-  border: 2px solid transparent !important;
-}
-
-.BKTT-Gallery__thumb.is-active {
-  border-color: #0d8cff !important;
-}
-
-.BKTT-Gallery__thumbImage {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.BKTT-Gallery__controls {
-  position: absolute;
-  left: 0.75rem;
-  bottom: 0.75rem;
-  display: flex;
-  align-items: center;
-  gap: 0;
-  z-index: 2;
-  background: #0d8cff;
-  border-radius: 999px;
-  padding: 0.25rem;
-}
-
-.BKTT-Gallery__control {
-  width: 28px;
-  height: 28px;
-  border-radius: 999px;
-  background: #0d8cff !important;
-  color: var(--custom-white);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.BKTT-Gallery__control:hover {
-  background: #0877c7 !important;
-}
-
-.BKTT-Gallery__controlInfo {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  color: var(--custom-white);
-  font-size: 1rem;
-  flex-shrink: 0;
-}*/
-
 /* MASONRY */
 
 .BKTT-Detalle .BKTT-Masonry {
   column-count: 3;
   column-gap: 1rem;
 }
-
 .BKTT-Detalle .BKTT-Masonry .masonry-item {
   width: 100%;
   display: block;
   margin-bottom: 1rem;
   break-inside: avoid;
 }
-
-.BKTT-Detalle .BKTT-Masonry .masonry-item .card img {
-  display: block;
-}
-
 .BKTT-Detalle .BKTT-Masonry .masonry-item .card {
   line-height: 0;
 }
-
+.BKTT-Detalle .BKTT-Masonry .masonry-item .card img {
+  display: block;
+}
 @media (max-width: 767px) {
-  /*.BKTT-Gallery__mainImage {
-    height: 260px;
-  }
-
-  .BKTT-Gallery__thumb {
-    width: 68px;
-    height: 54px;
-  }*/
-
   .BKTT-Detalle .BKTT-Masonry {
     column-count: 2;
   }

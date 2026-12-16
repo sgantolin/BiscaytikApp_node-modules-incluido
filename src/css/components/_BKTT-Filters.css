@@ -12,31 +12,6 @@
   display: flex;
 }
 
-/*.BKTT-Filters .card, 
-.BKTT-Filtros .card {
-  border-radius: 0;
-  border-right-color: var(--custom-white);
-  border-left-color: var(--custom-white);
-  border-top-color: var(--custom-white);
-}*/
-
-/*.BKTT-Filters .filtros-principales, 
-.BKTT-Filtros .filtros-principales {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  flex-wrap: wrap;
-  justify-content: space-between;
-}*/
-
-/*.BKTT-Filters--vertical, 
-.BKTT-Filtros--vertical {
-  flex-direction: column;
-  align-items: stretch;
-  gap: 0.5rem;
-}*/
-
-/*.BKTT-Filters button, .BKTT-Filters .BKTT-ChipBtn, .BKTT-Filtros button,*/
 .BKTT-Filtros .BKTT-ChipBtn {
   border: 1px solid var(--primary-color);
   background: var(--custom-white);
@@ -49,65 +24,7 @@
   gap: 8px;
 }
 
-/*.BKTT-Filters__filterBtn,
-.BKTT-Filters__order, *.BKTT-Filtros .BKTT-ChipBtn{
-  border-color: transparent !important;
-  color: var(--text-color) !important;
-}
 
-.BKTT-Filters__date {
-  border-radius: 0.35rem !important;
-  color: var(--text-color) !important;
-  border-color: var(--border-color) !important;
-}
-
-.BKTT-Filters__dateWrapper {
-  position: relative;
-}
-
-.BKTT-Filters__datePopover {
-  position: absolute;
-  top: calc(100% + 0.5rem);
-  left: 0;
-  z-index: 30;
-  min-width: 320px;
-  padding: 1rem;
-  border: 1px solid var(--border-color);
-  border-radius: 0.75rem;
-  background: var(--custom-white);
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
-}
-
-.BKTT-Filters__dateInputs {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.75rem;
-}
-
-.BKTT-Filters__dateInputs label {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--text-color);
-}
-
-.BKTT-Filters__dateInputs input {
-  padding: 0.55rem 0.7rem;
-  border: 1px solid var(--border-color);
-  border-radius: 0.5rem;
-  font-size: 0.9rem;
-}
-
-.BKTT-Filters__dateFooter {
-  display: flex;
-  justify-content: flex-end;
-  gap: 0.5rem;
-  margin-top: 0.85rem;
-}*/
-
-/*.BKTT-Filtros button.BKTT-Filters__chips, */
 .BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn {
   transition: all .2s ease;
   border: 1px solid var(--primary-color);
@@ -121,15 +38,16 @@
   gap: 8px;
 }
 
-/*.BKTT-Filtros button.BKTT-Filters__chips img*/
+.BKTT-Filtros .BKTT-Filters__chips img {
+  margin-right: 0 !important;
+}
+
 .BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn img {
   margin-right: 0 !important;
   opacity: 0.5;
   max-height: 18px;
 }
 
-/*.BKTT-Filtros button.BKTT-Filters__chips.is-selected,
-.BKTT-Filters__chips[aria-pressed="true"]*/
 .BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn.is-selected {
   background: var(--primary-color);
   color: var(--custom-white);
@@ -138,10 +56,9 @@
 .BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn.is-selected::after {
   font-family: "Font Awesome 6 Pro";
   content: "\f00d";
-  margin-left: 12px;
-  /*font-size: 4px;*/
   line-height: 1;
   color: currentColor;
+  margin-left: 0;
 }
 
 .BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn.is-selected img {

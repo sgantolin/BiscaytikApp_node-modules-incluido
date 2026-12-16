@@ -10,8 +10,8 @@
 .BKTT-FigureSlider {
   width: 100%;
   overflow: hidden;
-  margin-bottom: 0;
   position: relative;
+  margin-bottom: 20px;
 }
 
 .BKTT-FigureSlider ul {
@@ -29,7 +29,6 @@
 
 .BKTT-FigureSlider .carousel-item:after {
   content: "";
-  background: var(--text-color);
   background: linear-gradient(41deg, rgba(23, 23, 24, 0.51) 0%, rgba(23, 23, 24, 0) 77%);
   width: 100%;
   height: 100%;
@@ -92,8 +91,8 @@
   top: 0;
   justify-content: flex-end;
   margin-left: 24px;
-  margin-right: 5px;
   display: flex;
+  margin-right: 0;
 }
 
 .BKTT-FigureSlider .BKTT-CarrouselControl .BKTT-Icon {
@@ -339,14 +338,9 @@
 }
 
 .BKTT-FigureSlider .BKTT-CarrouselControl .BKTT-Icon .BKTT-Icon {
-  /*realmente uno de los 2 es  BKTT- Button*/
   font-size: 1.8rem !important;
   padding: 0;
   margin-top: 5px;
-}
-
-.BKTT-FigureSlider .BKTT-CarrouselControl>div {
-  margin-right: 0;
 }
 
 .BKTT-FigureSlider .BKTT-CarrouselControl>div .BKTT-Button {
@@ -382,7 +376,8 @@
 .BKTT-CardContainer--Slider .dfwp-list {
   width: 100% !important;
 }
-.BKTT-CardContainer--Slider .dfwp-column{
+
+.BKTT-CardContainer--Slider .dfwp-column {
   float: right;
 }
 
@@ -425,6 +420,15 @@
   height: 100%;
 }
 
+li:hover .sliderSummaryLinkItem h3.BKTT-Card__title,
+li:focus .sliderSummaryLinkItem h3.BKTT-Card__title,
+li:hover .sliderSummaryLinkItem h3.BKTT-Card__title a,
+li:focus .sliderSummaryLinkItem h3.BKTT-Card__title a,
+li:hover .sliderSummaryLinkItem h3.BKTT-Card__title a:after/*,
+li:focus .sliderSummaryLinkItemh3.BKTT-Card__title a:after*/ {
+  color: var(--custom-white);
+}
+
 @media (min-width: 1600px) {
   .BKTT-CardContainer--Slider {
     right: 14%;
@@ -446,10 +450,6 @@
   .BKTT-FigureSlider .carousel-indicators {
     margin-left: 4%;
     margin-right: 4%;
-  }
-
-  .BKTT-FigureSlider .w-100 {
-    height: 733px;
   }
 
   .carousel-indicators {
@@ -479,10 +479,17 @@
     max-width: 100%;
   }
 
-  /*summary links*/
   .BKTT-CardContainer--Slider {
     display: none !important;
   }
-}
+  .BKTT-FigureSlider,
+  .BKTT-FigureSlider .carousel-item:after,
+  .BKTT-FigureSlider .w-100 {
+    height: 650px;
+  }
 
-/*propuesta end*/
+  .BKTT-FigureSlider .carousel,
+  .BKTT-FigureSlider .carousel-inner {
+    height: 100%;
+  }
+}

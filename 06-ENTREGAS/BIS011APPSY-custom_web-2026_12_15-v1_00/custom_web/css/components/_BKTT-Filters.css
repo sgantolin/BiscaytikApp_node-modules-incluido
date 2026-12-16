@@ -1,0 +1,85 @@
+/*.BKTT-Filters, */
+.BKTT-Filtros {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.BKTT-Filtros .BKTT-Filters__chips {
+  gap: 8px;
+  display: flex;
+}
+
+.BKTT-Filtros .BKTT-ChipBtn {
+  border: 1px solid var(--primary-color);
+  background: var(--custom-white);
+  color: var(--primary-color);
+  border-radius: 999px;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn {
+  transition: all .2s ease;
+  border: 1px solid var(--primary-color);
+  background: var(--custom-white);
+  color: var(--primary-color);
+  border-radius: 999px;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.BKTT-Filtros .BKTT-Filters__chips img {
+  margin-right: 0 !important;
+}
+
+.BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn img {
+  margin-right: 0 !important;
+  opacity: 0.5;
+  max-height: 18px;
+}
+
+.BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn.is-selected {
+  background: var(--primary-color);
+  color: var(--custom-white);
+}
+
+.BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn.is-selected::after {
+  font-family: "Font Awesome 6 Pro";
+  content: "\f00d";
+  line-height: 1;
+  color: currentColor;
+  margin-left: 0;
+}
+
+.BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn.is-selected img {
+  filter: brightness(0) invert(1);
+  opacity: 1;
+}
+
+.BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn .BKTT-Label {
+  font-family: var(--font-family);
+  color: var(--text-color);
+  font-weight: bold;
+}
+
+.BKTT-Filtros .BKTT-Filters__chips .BKTT-ChipBtn.is-selected .BKTT-Label {
+  color: var(--custom-white);
+}
+
+@media (max-width: 991px) {
+  .BKTT-Filters {
+    flex-wrap: wrap !important;
+    overflow-x: auto;
+    flex-direction: row;
+  }
+}

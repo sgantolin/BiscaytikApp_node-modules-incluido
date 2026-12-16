@@ -24,6 +24,9 @@
 
 
 /*end resolver tema variable fuentes*/
+html,body{
+    letter-spacing: 1px;
+}
 :root {
     /* default font */
     --theme-font-family: 'Gelasio', serif;
@@ -51,4 +54,13 @@
 
     --theme-border-radius: 5px;
 
+}
+/*ajustes solo artea. Falta desarrollo para dar la posibilidad de que aparezcan o no los iconos en el menú */
+.BKTT-Nav .navbar-nav li a .BKTT-Icon {
+    display: none;
+}
+
+.BKTT-Nav .navbar-nav .dropdown-menu>li>a {
+    font-family: var(--font-family);
+    padding: 0.5rem 0.8rem;
 }

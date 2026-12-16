@@ -1,104 +1,131 @@
 .BKTT-footer {
- margin-top: auto;
- background-color: var(--footer-bg-color);
- padding: 2.5rem 2rem ;
- color: var(--text-color);
+  margin-top: auto;
+  background-color: var(--footer-bg-color);
+  padding: 2.5rem 2rem;
+  color: var(--text-color);
 }
 
 .BKTT-footer .BKTT-BackTop {
- position: fixed;
- bottom: 20px;
- right: 20px;
- border-radius: 50%;
- z-index: 999;
- box-shadow: 0px 0px 9px rgba(0, 0, 0, 0.35);
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 50%;
+  z-index: 999;
+  box-shadow: 0px 0px 9px rgba(0, 0, 0, 0.35);
 }
 
 .BKTT-BackTop .fa-arrow-up:before {
- color: var(--link-color-light);
+  color: var(--link-color-light);
 }
 
 .BKTT-footer .BKTT-BackTop:active,
 .BKTT-footer .BKTT-BackTop:hover {
- background-color: var(--secondary-color);
- border-color: var(--secondary-color);
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
 }
 
 .BKTT-footer .BKTT-RRSS .list-group-item {
- background-color: transparent;
- border-color: transparent;
- padding: 0;
+  background-color: transparent;
+  border-color: transparent;
+  padding: 0;
 }
 
 .BKTT-footer .BKTT-RRSS a {
- transition: all 0.3s ease-out;
+  transition: all 0.3s ease-out;
 }
 
 .BKTT-footer .BKTT-RRSS a:hover {
- color: var(--primary-color);
+  color: var(--primary-color);
 }
 
 .BKTT-footer h3 {
- font-size: 13px;
- color: var(--footer-text-color);
- font-weight: 400;
- margin-bottom: 1.5rem;
- text-transform: uppercase;
-}
-
-.BKTT_Logos--footer {
- gap: 32px;
+  font-size: 13px;
+  color: var(--footer-text-color);
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
 }
 
 .BKTT-footer ul {
- list-style: none;
- margin: 0px;
- padding: 0px;
+  list-style: none;
+  margin: 0px;
+  padding: 0px;
 }
+
 .BKTT-footer .BKTT-RRSS ul {
   display: flex;
   flex-direction: row;
-  gap:8px;
+  gap: 8px;
 }
-.BKTT-footer .BKTT-RRSS i[class="fa"]{
-  font-size:1.5rem;
+
+
+.BKTT-footer .BKTT-RRSS i[class="fa"] {
+  font-size: 1.5rem;
 }
 
 .BKTT-footer ul li {
- line-height: 13px;
- margin-bottom: 8px;
- color: var(--footer-text-color);
+  line-height: 13px;
+  margin-bottom: 8px;
+  color: var(--footer-text-color);
 }
 
+
+
 .BKTT-footer ul li a {
- color: var(--footer-text-color);
- text-decoration: none;
- font-size: 13px;
- line-height: 17px;
- font-weight: 600;
+  color: var(--footer-text-color);
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 17px;
+  font-weight: 600;
 }
 
 .BKTT-footer ul li a:hover {
- text-decoration: underline;
+  text-decoration: underline;
 }
-.BKTT-footer .justify-content-between{
+
+.BKTT-footer li .fa {
+  margin-right: 0.5rem;
+  position: relative;
+}
+
+.BKTT-footer .justify-content-between {
   text-align: center;
   font-size: small;
- }
-@media (max-width: 991px) {
- .BKTT-footer {
-  padding-bottom: 6rem;
- }
- .BKTT-footer h3 {
+}
+
+.BKTT-footer ul+h3 {
+  margin-top: 1.5rem;
+}
+
+.BKTT-footer .BKTT-RRSS+ul li {
+  font-size: 0.85rem;
+}
+
+
+.BKTT-footer .BKTT-RRSS ul:first-child a {
+  font-size: 1.5rem;
+}
+
+.BKTT_Logos--footer {
+  gap: 32px;
   margin-bottom: 1rem;
- }
+}
 
- .BKTT-footer .BKTT-RRSS {
-  display: flex;
-  justify-content: center;
- }
+@media (max-width: 991px) {
+  .BKTT-footer {
+    padding-bottom: 6rem;
+  }
 
- .BKTT_Logos--footer {
-  flex-direction: column;
- }
+  .BKTT-footer h3 {
+    margin-bottom: 1rem;
+  }
+
+  .BKTT-footer .BKTT-RRSS {
+    display: flex;
+    justify-content: center;
+  }
+
+  .BKTT_Logos--footer {
+    flex-direction: column;
+  }
 }

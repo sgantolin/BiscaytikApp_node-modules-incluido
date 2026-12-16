@@ -1,0 +1,54 @@
+/*resolver tema variable fuentes*/
+/*@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400..700;1,400..700&display=swap');*/
+
+@font-face {
+    font-family: 'Gelasio';
+    src: url('./../../assets/fonts/Gelasio/Gelasio-VariableFont_wght.ttf') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: url('./../../assets/fonts/Poppins/Poppins-Regular.ttf') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins Italic';
+    src: url('./../../assets/fonts/Poppins/Poppins-Italic.ttf') format('woff2');
+    font-weight: 400;
+    font-style: italic;
+}
+
+
+/*end resolver tema variable fuentes*/
+:root {
+    /* default font */
+    --theme-font-family: 'Gelasio', serif;
+    --theme-font-family-secondary: 'Poppins', sans-serif;
+    --theme-font-family-italic: 'Poppins Italic', sans-serif;
+    /*icon font*/
+
+    /*default colors*/
+    --theme-white: #FAF8F2;
+    --theme-beige: #FAF8F2;
+    --theme-primary-color: #C82909;
+    --theme-primary-color--100: #FEEBE7;
+    --theme-secondary-color: #2D2D31;
+
+    --theme-black: #2D2D31;
+    --theme-grey__text: #71717A;
+    --theme-border-color: #ddd;
+    --theme-grey__background: #f1f1f1;
+    --theme-footer-bg-color: var(--theme-black);
+    --theme-footer-text-color: var(--theme-white);
+    --theme-important-color: #fff;
+
+    --theme-menu-image: none;
+    --theme-list-image: none;
+
+    --theme-border-radius: 5px;
+
+}
